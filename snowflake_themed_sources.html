@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Surveillance - Data Sources (Snowflake Theme)</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #29B5E8 0%, #1E3A8A 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        h1 {
+            color: #1E3A8A;
+            text-align: center;
+            font-size: 2.8em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
+        }
+        .subtitle {
+            text-align: center;
+            color: #29B5E8;
+            font-size: 1.4em;
+            font-weight: 500;
+            margin-bottom: 50px;
+        }
+        .diagram-container {
+            margin: 40px 0;
+            padding: 40px;
+            background: #F8FAFC;
+            border-radius: 20px;
+            border: 2px solid #E2E8F0;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        .mermaid {
+            text-align: center;
+        }
+        .source-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .source-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+            border: 2px solid #E2E8F0;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .source-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(41, 181, 232, 0.15);
+            border-color: #29B5E8;
+        }
+        .source-card h3 {
+            color: #1E3A8A;
+            margin-top: 0;
+            font-size: 1.3em;
+            font-weight: 600;
+            border-bottom: 3px solid #29B5E8;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+        .source-card ul {
+            color: #475569;
+            line-height: 1.8;
+            margin: 0;
+            padding-left: 20px;
+        }
+        .source-card li {
+            margin-bottom: 8px;
+        }
+        .snowflake-brand {
+            background: linear-gradient(135deg, #29B5E8 0%, #1E3A8A 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        .snowflake-brand h3 {
+            margin: 0 0 15px 0;
+            font-size: 1.6em;
+            font-weight: 600;
+        }
+        .snowflake-brand p {
+            margin: 0;
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>❄️ Trade Surveillance Data Sources</h1>
+        <p class="subtitle">Unified Data Foundation on Snowflake Data Cloud</p>
+        
+        <div class="diagram-container">
+            <div class="mermaid">
+                graph TB
+                    %% Central Hub
+                    subgraph "❄️ Snowflake Data Cloud"
+                        CORE[🎯 Unified Data Platform<br/>Single Source of Truth<br/>Native AI Processing<br/>Enterprise Security]
+                    end
+
+                    %% Trading Data
+                    subgraph "💹 TRADING DATA"
+                        A1[📈 Market Data<br/>────────────<br/>• Stock Prices & OHLC<br/>• Trading Volume<br/>• Market Indices<br/>• VWAP Calculations]
+                        
+                        A2[💼 Trading Records<br/>────────────<br/>• Transaction Data<br/>• Order Executions<br/>• Position Holdings<br/>• Account Balances]
+                    end
+
+                    %% Customer Data
+                    subgraph "👥 CUSTOMER DATA"
+                        B1[🆔 Customer Profiles<br/>────────────<br/>• KYC Information<br/>• Risk Ratings<br/>• Account Details<br/>• Geographic Data]
+                        
+                        B2[⚖️ Compliance Data<br/>────────────<br/>• PEP Status<br/>• Account Classifications<br/>• Trading Permissions<br/>• Risk Categories]
+                    end
+
+                    %% Market Intelligence
+                    subgraph "📰 MARKET INTELLIGENCE"
+                        C1[📅 Market Events<br/>────────────<br/>• Earnings Announcements<br/>• Material Events<br/>• Corporate Actions<br/>• Price Impact Data]
+                        
+                        C2[📋 Policy Documents<br/>────────────<br/>• Insider Trading Policy<br/>• Wash Trading Rules<br/>• Position Limits<br/>• Market Making Rules]
+                    end
+
+                    %% AI Surveillance
+                    subgraph "🧠 AI SURVEILLANCE"
+                        D1[🚨 Alert Generation<br/>────────────<br/>• Rule-based Detection<br/>• AI Risk Scoring<br/>• Anomaly Detection<br/>• Pattern Recognition]
+                        
+                        D2[🕸️ Graph Analytics<br/>────────────<br/>• Customer Relationships<br/>• Account Networks<br/>• Trading Connections<br/>• Pattern Analysis]
+                    end
+
+                    %% Connections
+                    A1 --> CORE
+                    A2 --> CORE
+                    B1 --> CORE
+                    B2 --> CORE
+                    C1 --> CORE
+                    C2 --> CORE
+                    
+                    CORE --> D1
+                    CORE --> D2
+
+                    %% Styling
+                    classDef trading fill:#E0F2FE,stroke:#0891B2,stroke-width:3px,color:#0E7490
+                    classDef customer fill:#DBEAFE,stroke:#2563EB,stroke-width:3px,color:#1D4ED8
+                    classDef intelligence fill:#FEF3C7,stroke:#D97706,stroke-width:3px,color:#B45309
+                    classDef ai fill:#F3E8FF,stroke:#9333EA,stroke-width:3px,color:#7C3AED
+                    classDef core fill:#29B5E8,stroke:#1E3A8A,stroke-width:4px,color:#FFFFFF
+
+                    class A1,A2 trading
+                    class B1,B2 customer  
+                    class C1,C2 intelligence
+                    class D1,D2 ai
+                    class CORE core
+            </div>
+        </div>
+
+        <div class="source-grid">
+            <div class="source-card">
+                <h3>💹 Trading Data</h3>
+                <ul>
+                    <li>Real-time market prices and OHLC data</li>
+                    <li>Trading volume and market indices</li>
+                    <li>Transaction records and order executions</li>
+                    <li>Position holdings and account balances</li>
+                    <li>VWAP calculations and market metrics</li>
+                </ul>
+            </div>
+            
+            <div class="source-card">
+                <h3>👥 Customer Data</h3>
+                <ul>
+                    <li>KYC information and identity verification</li>
+                    <li>Customer risk ratings and classifications</li>
+                    <li>Account details and relationship mapping</li>
+                    <li>PEP status and compliance categories</li>
+                    <li>Geographic data and trading permissions</li>
+                </ul>
+            </div>
+            
+            <div class="source-card">
+                <h3>📰 Market Intelligence</h3>
+                <ul>
+                    <li>Earnings announcements and material events</li>
+                    <li>Corporate actions and market news</li>
+                    <li>Price impact data and event timing</li>
+                    <li>Insider trading policies and compliance rules</li>
+                    <li>Wash trading prevention and position limits</li>
+                </ul>
+            </div>
+            
+            <div class="source-card">
+                <h3>🧠 AI Surveillance</h3>
+                <ul>
+                    <li>Rule-based detection and alert generation</li>
+                    <li>AI-powered risk scoring and classification</li>
+                    <li>Anomaly detection and pattern recognition</li>
+                    <li>Customer relationship and network analysis</li>
+                    <li>Graph analytics and coordination detection</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="snowflake-brand">
+            <h3>❄️ Powered by Snowflake Data Cloud</h3>
+            <p>Unified platform combining enterprise data warehousing with native AI capabilities for comprehensive trade surveillance and regulatory compliance</p>
+        </div>
+
+    </div>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            flowchart: {
+                curve: 'basis',
+                padding: 30,
+                nodeSpacing: 60,
+                rankSpacing: 90
+            },
+            themeVariables: {
+                primaryColor: '#FFFFFF',
+                primaryTextColor: '#1E293B',
+                primaryBorderColor: '#29B5E8',
+                lineColor: '#64748B',
+                sectionBkgColor: '#F8FAFC',
+                altSectionBkgColor: '#FFFFFF',
+                gridColor: '#E2E8F0',
+                subSectionColor: '#475569',
+                fontSize: '14px',
+                fontFamily: 'Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif'
+            }
+        });
+    </script>
+</body>
+</html>
+
+

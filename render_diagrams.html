@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Surveillance Demo - Visual Slides</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-left: 15px;
+            border-left: 4px solid #e74c3c;
+        }
+        .diagram-container {
+            margin: 30px 0;
+            padding: 20px;
+            background: #fafafa;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        .mermaid {
+            text-align: center;
+        }
+        .note {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #27ae60;
+            margin: 20px 0;
+        }
+        .instructions {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Trade Surveillance Demo - Visual Slides</h1>
+        
+        <div class="instructions">
+            <h3>📋 How to Use This Page:</h3>
+            <ul>
+                <li><strong>View:</strong> All diagrams render automatically below</li>
+                <li><strong>Save as PDF:</strong> Print this page and select "Save as PDF"</li>
+                <li><strong>Screenshots:</strong> Use browser screenshot tools for individual diagrams</li>
+                <li><strong>Present:</strong> Use browser full-screen mode (F11) for presentations</li>
+            </ul>
+        </div>
+
+        <h2>📊 Slide 1: Complete Demo Sources & Components</h2>
+        <div class="diagram-container">
+            <div class="mermaid">
+                graph TB
+                    %% Data Sources
+                    subgraph "📊 Core Data Sources"
+                        A1[Market Data<br/>• Stock Prices<br/>• Volume Data<br/>• OHLC Data<br/>• VWAP Calculations]
+                        A2[Customer Data<br/>• KYC Information<br/>• Risk Ratings<br/>• PEP Status<br/>• Account Details]
+                        A3[Trading Data<br/>• Transaction Records<br/>• Trade Orders<br/>• Execution Details<br/>• Position Limits]
+                        A4[Policy Documents<br/>• Compliance Policies<br/>• Regulatory Guidelines<br/>• Internal Rules<br/>• Violation Definitions]
+                        A5[Market Events<br/>• Earnings Announcements<br/>• Material Events<br/>• News Triggers<br/>• Regulatory Changes]
+                    end
+
+                    %% Snowflake Platform
+                    subgraph "❄️ Snowflake Data Cloud Platform"
+                        B1[Data Warehouse<br/>• Unified Storage<br/>• Query Engine<br/>• Compute Scaling<br/>• Security & Governance]
+                        
+                        subgraph "🧠 Cortex AI Suite"
+                            C1[Cortex ML<br/>• Anomaly Detection<br/>• Classification Models<br/>• Time Series Forecasting<br/>• Feature Engineering]
+                            C2[Cortex Complete<br/>• Natural Language Analysis<br/>• Risk Assessment<br/>• Automated Explanations<br/>• Text Summarization]
+                            C3[Cortex Search<br/>• Document Analysis<br/>• Pattern Recognition<br/>• Semantic Search<br/>• Multi-language Support]
+                            C4[Cortex Analyst<br/>• Natural Language Queries<br/>• Executive Insights<br/>• Automated Reporting<br/>• Predictive Analytics]
+                        end
+                        
+                        subgraph "🤖 Advanced AI Capabilities"
+                            D1[Snowflake Intelligence<br/>• AI Agents<br/>• Policy Analysis<br/>• Investigation Support<br/>• Regulatory Guidance]
+                            D2[Graph RAG<br/>• Relationship Mapping<br/>• Network Analysis<br/>• Multi-hop Connections<br/>• Hidden Pattern Discovery]
+                        end
+                    end
+
+                    %% Applications & Interfaces
+                    subgraph "🖥️ User Interfaces & Applications"
+                        E1[Streamlit Dashboard<br/>• Real-time Monitoring<br/>• Interactive Visualizations<br/>• Executive Dashboards<br/>• Investigation Tools]
+                        E2[SQL Analytics<br/>• Traditional Queries<br/>• Custom Reports<br/>• Ad-hoc Analysis<br/>• Data Exploration]
+                        E3[Intelligence Agents<br/>• Natural Language Interface<br/>• Conversational AI<br/>• Expert Analysis<br/>• Automated Insights]
+                    end
+
+                    %% Detection Systems
+                    subgraph "🔍 Detection & Monitoring Systems"
+                        F1[Traditional Rules<br/>• Hard-coded Patterns<br/>• Threshold Alerts<br/>• Basic Filters<br/>• Static Logic]
+                        F2[AI-Enhanced Detection<br/>• Machine Learning Models<br/>• Adaptive Algorithms<br/>• Real-time Scoring<br/>• Pattern Learning]
+                        F3[Predictive Analytics<br/>• Risk Forecasting<br/>• Trend Analysis<br/>• Early Warning<br/>• Prevention Systems]
+                    end
+
+                    %% Surveillance Types
+                    subgraph "⚠️ Surveillance Capabilities"
+                        G1[Insider Trading<br/>• PEP Monitoring<br/>• Event Timing Analysis<br/>• Material Information<br/>• Trading Windows]
+                        G2[Wash Trading<br/>• Coordinated Accounts<br/>• Price Manipulation<br/>• Volume Patterns<br/>• Cross-matching]
+                        G3[Position Limits<br/>• Exposure Monitoring<br/>• Limit Violations<br/>• Risk Concentration<br/>• Regulatory Compliance]
+                        G4[Market Manipulation<br/>• Network Analysis<br/>• Coordination Patterns<br/>• Suspicious Timing<br/>• Multi-account Schemes]
+                    end
+
+                    %% Compliance & Reporting
+                    subgraph "📋 Compliance & Reporting"
+                        H1[Regulatory Reporting<br/>• SAR Generation<br/>• SEC Notifications<br/>• Audit Trails<br/>• Investigation Reports]
+                        H2[Risk Management<br/>• Real-time Alerts<br/>• Escalation Workflows<br/>• Case Management<br/>• Remediation Tracking]
+                        H3[Executive Analytics<br/>• Performance Metrics<br/>• ROI Analysis<br/>• Effectiveness Tracking<br/>• Strategic Insights]
+                    end
+
+                    %% Connections
+                    A1 --> B1
+                    A2 --> B1
+                    A3 --> B1
+                    A4 --> B1
+                    A5 --> B1
+
+                    B1 --> C1
+                    B1 --> C2
+                    B1 --> C3
+                    B1 --> C4
+                    B1 --> D1
+                    B1 --> D2
+
+                    C1 --> E1
+                    C2 --> E2
+                    C3 --> E3
+                    C4 --> E3
+                    D1 --> E3
+                    D2 --> E1
+
+                    B1 --> F1
+                    C1 --> F2
+                    C4 --> F3
+
+                    F1 --> G1
+                    F1 --> G2
+                    F1 --> G3
+                    F2 --> G1
+                    F2 --> G2
+                    F2 --> G3
+                    F2 --> G4
+                    F3 --> G4
+
+                    G1 --> H1
+                    G2 --> H1
+                    G3 --> H2
+                    G4 --> H2
+                    F2 --> H3
+                    F3 --> H3
+
+                    %% Styling
+                    classDef dataSource fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+                    classDef snowflake fill:#f3e5f5,stroke:#4a148c,stroke-width:2px
+                    classDef ai fill:#e8f5e8,stroke:#1b5e20,stroke-width:3px
+                    classDef interface fill:#fff3e0,stroke:#e65100,stroke-width:2px
+                    classDef detection fill:#fce4ec,stroke:#880e4f,stroke-width:2px
+                    classDef surveillance fill:#f1f8e9,stroke:#33691e,stroke-width:2px
+                    classDef compliance fill:#e0f2f1,stroke:#004d40,stroke-width:2px
+
+                    class A1,A2,A3,A4,A5 dataSource
+                    class B1 snowflake
+                    class C1,C2,C3,C4,D1,D2 ai
+                    class E1,E2,E3 interface
+                    class F1,F2,F3 detection
+                    class G1,G2,G3,G4 surveillance
+                    class H1,H2,H3 compliance
+            </div>
+        </div>
+
+        <div class="note">
+            <strong>📊 Component Summary:</strong> 29+ integrated components including 5 data sources, 7 AI technologies, 4 detection methods, and complete surveillance ecosystem.
+        </div>
+
+        <h2>🔄 Slide 2: Data & Process Flow</h2>
+        <div class="diagram-container">
+            <div class="mermaid">
+                graph LR
+                    %% Input Sources
+                    subgraph "📊 Data Sources"
+                        A[Market Data<br/>Trading Data<br/>Customer Data<br/>Policy Documents<br/>Market Events]
+                    end
+
+                    %% Snowflake Platform
+                    subgraph "❄️ Snowflake Data Cloud"
+                        subgraph "🧠 Cortex AI Suite"
+                            B1[ML Models]
+                            B2[NLP Analysis]
+                            B3[Document AI]
+                            B4[Graph RAG]
+                        end
+                        
+                        subgraph "🤖 Intelligence"
+                            C1[AI Agents]
+                            C2[Predictive Analytics]
+                            C3[Network Analysis]
+                        end
+                    end
+
+                    %% Outputs
+                    subgraph "🎯 Business Outcomes"
+                        D[Real-time Alerts<br/>Investigation Support<br/>Regulatory Reporting<br/>Executive Intelligence]
+                    end
+
+                    %% Value Metrics
+                    subgraph "💰 Business Value"
+                        E[+300% Detection<br/>-60% False Positives<br/>$2.3M Savings<br/>97% Accuracy]
+                    end
+
+                    A --> B1
+                    A --> B2
+                    A --> B3
+                    A --> B4
+                    B1 --> C1
+                    B2 --> C1
+                    B3 --> C2
+                    B4 --> C3
+                    C1 --> D
+                    C2 --> D
+                    C3 --> D
+                    D --> E
+
+                    classDef source fill:#e3f2fd,stroke:#0277bd,stroke-width:2px
+                    classDef platform fill:#e8f5e8,stroke:#2e7d32,stroke-width:3px
+                    classDef intelligence fill:#f3e5f5,stroke:#7b1fa2,stroke-width:3px
+                    classDef outcome fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+                    classDef value fill:#e0f2f1,stroke:#00695c,stroke-width:3px
+
+                    class A source
+                    class B1,B2,B3,B4 platform
+                    class C1,C2,C3 intelligence
+                    class D outcome
+                    class E value
+            </div>
+        </div>
+
+        <h2>🎯 Slide 3: Business Transformation</h2>
+        <div class="diagram-container">
+            <div class="mermaid">
+                graph TB
+                    subgraph "❌ Traditional Surveillance (Before)"
+                        T1[Manual Rule Creation<br/>⚙️ Hard-coded patterns<br/>📏 Static thresholds<br/>👥 Expert dependency]
+                        T2[Reactive Detection<br/>🚨 After-the-fact alerts<br/>❌ 95% false positives<br/>⏰ 4-6 hours per investigation]
+                        T3[Limited Intelligence<br/>🔍 Basic pattern matching<br/>📊 Siloed data analysis<br/>💡 Missing sophisticated schemes]
+                        T4[High Operational Cost<br/>💰 $47M+ in investigation costs<br/>👥 Large compliance teams<br/>🚨 Frequent regulatory fines]
+                    end
+
+                    subgraph "✅ AI-Enhanced Surveillance (After)"
+                        A1[Intelligent AI Models<br/>🧠 Self-learning algorithms<br/>📈 Adaptive thresholds<br/>🤖 Continuous improvement]
+                        A2[Proactive Prevention<br/>🔮 Predictive risk scoring<br/>✅ 97% accuracy rate<br/>⚡ 2-minute analysis time]
+                        A3[Advanced Intelligence<br/>🕸️ Network analysis<br/>💬 Natural language queries<br/>🎯 Hidden pattern discovery]
+                        A4[Optimized Operations<br/>💰 $2.3M annual savings<br/>📊 10x team effectiveness<br/>🏆 Regulatory confidence]
+                    end
+
+                    %% Transformation Arrows
+                    T1 ==> A1
+                    T2 ==> A2
+                    T3 ==> A3
+                    T4 ==> A4
+
+                    %% Styling
+                    classDef before fill:#ffebee,stroke:#c62828,stroke-width:2px
+                    classDef after fill:#e8f5e8,stroke:#2e7d32,stroke-width:3px
+
+                    class T1,T2,T3,T4 before
+                    class A1,A2,A3,A4 after
+            </div>
+        </div>
+
+        <div class="note">
+            <strong>💰 Key Value:</strong> Transform from reactive, manual surveillance to proactive, AI-powered prevention with 300% better detection and $2.3M annual savings.
+        </div>
+
+    </div>
+
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'default',
+            flowchart: {
+                curve: 'basis',
+                padding: 20
+            },
+            themeVariables: {
+                primaryColor: '#ffffff',
+                primaryTextColor: '#2c3e50',
+                primaryBorderColor: '#3498db',
+                lineColor: '#7f8c8d',
+                sectionBkgColor: '#ecf0f1',
+                altSectionBkgColor: '#ffffff',
+                gridColor: '#bdc3c7',
+                subSectionColor: '#34495e'
+            }
+        });
+    </script>
+</body>
+</html>
+

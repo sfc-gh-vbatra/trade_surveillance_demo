@@ -1,0 +1,11 @@
+# Streamlit Trade Surveillance App Requirements
+# All packages are pre-installed in Snowflake Streamlit environment
+
+streamlit>=1.28.0
+pandas>=1.5.0
+plotly>=5.15.0
+numpy>=1.21.0
+
+# Note: These are for reference only
+# Snowflake Streamlit includes all required packages by default
+
